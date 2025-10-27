@@ -1,0 +1,233 @@
+.page {
+	max-width: 1100px;
+	margin: 16px auto 48px;
+	padding: 0 16px;
+}
+
+.title {
+	font-size: 28px;
+	margin-bottom: 24px;
+	color: var(--text-color);
+}
+
+.form {
+	background: var(--bg-color);
+	border: 1px solid var(--border-color);
+	border-radius: 12px;
+	padding: 24px;
+	margin-bottom: 24px;
+	display: grid;
+	gap: 16px;
+}
+
+.formRow {
+	display: flex;
+	flex-direction: column;
+}
+
+.label {
+	font-weight: 600;
+	margin-bottom: 8px;
+}
+
+.input, .textarea, .select {
+	width: 100%;
+	padding: 10px 12px;
+	border-radius: 8px;
+	border: 1px solid var(--border-color);
+	background: var(--bg-color);
+	color: var(--text-color);
+	font-size: 16px;
+}
+
+.input[type='number']::-webkit-outer-spin-button,
+.input[type='number']::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.input[type='number'] {
+  -moz-appearance: textfield;
+}
+
+.hiddenFileInput {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	margin: -1px;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border-width: 0;
+}
+
+.fileSelectLabel {
+	display: inline-block;
+	background: #f0f0f0;
+	color: #333;
+	padding: 10px 16px;
+	border-radius: 8px;
+	border: 1px solid var(--border-color);
+	cursor: pointer;
+	font-size: 14px;
+	font-weight: 600;
+	text-align: center;
+	margin-bottom: 12px;
+}
+
+.fileSelectLabel:hover {
+	background: #e0e0e0;
+}
+
+.textarea {
+	min-height: 100px;
+	resize: vertical;
+}
+
+.error {
+	color: #f44336;
+	font-size: 12px;
+	margin-top: 4px;
+}
+
+.previewImage {
+	width: 100px;
+	height: 100px;
+	object-fit: cover;
+	border-radius: 8px;
+	margin-top: 12px;
+	border: 1px solid var(--border-color);
+}
+
+.submitBtn, .cancelBtn, .editBtn, .deleteBtn, .cropBtn {
+	padding: 10px 16px;
+	border-radius: 8px;
+	border: none;
+	cursor: pointer;
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.submitBtn {
+	background: var(--accent-color);
+	color: white;
+}
+
+.cancelBtn {
+	background: #f0f0f0;
+	color: #333;
+}
+
+.table {
+	width: 100%;
+	border-collapse: collapse;
+	background: var(--bg-color);
+	border: 1px solid var(--border-color);
+	border-radius: 12px;
+	overflow: hidden;
+}
+
+.table th, .table td {
+	padding: 12px 16px;
+	text-align: left;
+	border-bottom: 1px solid var(--border-color);
+	vertical-align: middle;
+}
+
+.table th {
+	background: var(--accent-light);
+}
+
+.table tr:last-child td {
+	border-bottom: none;
+}
+
+.tableImage {
+	width: 60px;
+	height: 60px;
+	object-fit: cover;
+	border-radius: 8px;
+}
+
+.editBtn {
+	background: #ffc107;
+	color: #333;
+	margin-right: 8px;
+}
+
+.deleteBtn {
+	background: #f44336;
+	color: white;
+}
+
+.cropModal {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.7);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	z-index: 1000;
+	padding: 24px;
+}
+
+.cropBtn {
+	margin-top: 16px;
+	background: var(--accent-color);
+	color: white;
+}
+
+@media (max-width: 768px) {
+    .table thead {
+        display: none;
+    }
+
+    .table tr {
+        display: block;
+        margin-bottom: 16px;
+        border: 1px solid var(--border-color);
+        border-radius: 8px;
+    }
+
+    .table td {
+        display: block;
+        text-align: right;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .table td:last-child {
+        border-bottom: none;
+    }
+
+    .table td::before {
+        content: attr(data-label);
+        float: left;
+        font-weight: 600;
+        color: var(--text-color);
+    }
+
+    .tableImage {
+        max-width: 100px;
+        margin: 0 auto 10px;
+        display: block;
+    }
+
+    .form {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .title {
+        font-size: 22px;
+    }
+
+    .cropModal {
+        padding: 16px;
+    }
+}

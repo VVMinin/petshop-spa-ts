@@ -1,0 +1,72 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: calc(100vh - 80px);
+  padding: 0 24px;
+}
+
+.content {
+  max-width: 600px;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0 0 16px;
+}
+
+.subtitle {
+  font-size: 20px;
+  color: var(--text-color);
+  margin: 0 0 32px;
+  opacity: 0.8;
+}
+
+.ctaButton {
+  display: inline-block;
+  padding: 14px 28px;
+  font-size: 18px;
+  font-weight: 600;
+  color: white;
+  background: var(--accent-color);
+  border-radius: 12px;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.ctaButton:hover {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 36px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        height: auto;
+        padding: 60px 24px;
+    }
+
+    .title {
+        font-size: 28px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .ctaButton {
+        padding: 12px 24px;
+        font-size: 16px;
+    }
+}

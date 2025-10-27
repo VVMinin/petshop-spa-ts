@@ -1,0 +1,262 @@
+.page {
+	max-width: 1100px;
+	margin: 16px auto 48px;
+	padding: 0 16px;
+	background: var(--bg-color);
+	color: var(--text-color);
+}
+
+.searchCard {
+	background: var(--bg-color);
+	border-radius: 12px;
+	box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+	padding: 16px;
+	margin-bottom: 16px;
+	border: 1px solid var(--border-color);
+}
+
+.searchInput {
+	width: 100%;
+	font-size: 16px;
+	padding: 10px 12px;
+	border: 1px solid #dcdcdc;
+	border-radius: 8px;
+	outline: none;
+}
+
+.searchInput:focus {
+	border-color: var(--accent-color);
+	box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.layout {
+	display: grid;
+	grid-template-columns: 260px 1fr;
+	gap: 16px;
+	align-items: start;
+}
+
+.categories {
+	background: var(--bg-color);
+	border-radius: 12px;
+	box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+	border: 1px solid var(--border-color);
+	padding: 16px;
+	min-height: 360px;
+}
+
+.blockTitle {
+	margin: 0 0 12px;
+	font-size: 18px;
+	color: var(--text-color);
+}
+
+.catList {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 8px;
+}
+
+.catBtn,
+.catBtnActive {
+	width: 100%;
+	text-align: left;
+	padding: 10px 12px;
+	border-radius: 8px;
+	border: 1px solid var(--border-color);
+	background: var(--bg-color);
+	cursor: pointer;
+	color: var(--text-color);
+}
+
+.catBtn:hover {
+	background: var(--accent-light);
+	border-color: var(--accent-color);
+}
+
+.catBtnActive {
+	border-color: var(--accent-color);
+	background: var(--accent-light);
+	color: var(--accent-color);
+}
+
+.content {
+	display: block;
+}
+
+.sortRow {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-top: 8px;
+	margin-bottom: 12px;
+}
+
+.sortLabel {
+	color: var(--text-color);
+}
+
+.sortSelect {
+	padding: 8px 10px;
+	border: 1px solid var(--border-color);
+	border-radius: 8px;
+	outline: none;
+	background: var(--bg-color);
+}
+
+.sortSelect:focus {
+	border-color: var(--accent-color);
+	box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.list {
+	display: grid;
+	gap: 12px;
+}
+
+.productCard {
+	background: var(--bg-color);
+	border-radius: 12px;
+	box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+	border: 1px solid var(--border-color);
+	padding: 14px 16px;
+	display: flex;
+	gap: 16px;
+	align-items: center;
+}
+
+.productInfo {
+	flex: 1;
+}
+
+.productTitle {
+	font-size: 16px;
+	font-weight: 600;
+	color: var(--text-color);
+	margin-bottom: 6px;
+}
+
+.productMeta {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+}
+
+.badge {
+	padding: 4px 8px;
+	border-radius: 999px;
+	background: var(--accent-light);
+	color: var(--accent-color);
+	border: 1px solid #cfc8ff;
+	font-size: 12px;
+}
+
+.price {
+	font-weight: 700;
+	color: var(--text-color);
+}
+
+.productActions {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.addToCartBtn {
+	background: var(--accent-color);
+	color: white;
+	border: none;
+	padding: 8px 12px;
+	border-radius: 8px;
+	cursor: pointer;
+	font-size: 14px;
+}
+
+.addToCartBtn:hover {
+	opacity: 0.9;
+}
+
+.quantityInCart {
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--accent-color);
+	padding: 8px;
+}
+
+.link {
+	color: var(--text-color);
+	text-decoration: none;
+	padding: 8px 10px;
+	border-radius: 8px;
+	border: 1px solid var(--border-color);
+}
+
+.link:hover {
+	background: var(--accent-light);
+}
+
+.empty {
+	padding: 16px;
+	border-radius: 12px;
+	border: 1px dashed var(--border-color);
+	color: #666;
+	background: var(--bg-color);
+}
+
+.pagination {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 8px;
+	margin-top: 24px;
+}
+
+.pagination button {
+	padding: 8px 12px;
+	border-radius: 8px;
+	border: 1px solid var(--border-color);
+	background: var(--bg-color);
+	color: var(--text-color);
+	cursor: pointer;
+}
+
+.pagination button:hover {
+	background: var(--accent-light);
+	border-color: var(--accent-color);
+}
+
+.pagination button:disabled {
+	cursor: not-allowed;
+	opacity: 0.5;
+}
+
+.pagination .activePage {
+	background: var(--accent-color);
+	color: white;
+	border-color: var(--accent-color);
+}
+
+@media (max-width: 992px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .productCard {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .productActions {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .sortRow {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
